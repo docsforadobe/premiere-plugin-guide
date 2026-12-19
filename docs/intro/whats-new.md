@@ -1,5 +1,13 @@
 # Whats New
 
+## What's New in 27.0
+
+The ControlSurface SDK has added support for the new Color Mode. Its headers
+have been updated to the latest formatting standard, and the ControlSurface
+sample now includes code to exercise the new ColorGrade Suite.
+
+Also added fixes to the SDK headers to improve Windows ARM64 (WinARM) support.
+
 ## What's New in 26.0
 
 Premiere Pro has added support for WinARM-native plugins. Additionally, we've

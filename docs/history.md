@@ -2,6 +2,7 @@
 
 | Date              | Maintainer                  | Version                             |
 | ----------------- | --------------------------- | ----------------------------------- |
+| 22 October 2026   | Abhinav Asati, Vinayak Garg | Version 27.0                        |
 | 10 Apr 2026       | Bruce Bullis                | Formatting and editing updates.     |
 | 2 Feb 2026        | Bruce Bullis                | Version 26.2                        |
 | 17 Oct 2025       | Bruce Bullis                | Version 25.6                        |
